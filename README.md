@@ -3,7 +3,7 @@
 University NLP project, Fall 2026. Four-class phrase-pair inference using classical and
 neural baselines, directional-consistency training, prompt engineering and probability voting.
 
-**Team:** `02-24-03403`  
+**Team:** ` WUBBA-02-24-03403 `  
 **Status (18 December 2026):** Development experiments, four-model checkpoint replay and
 Codabench development submission completed. The submitted English Track 1 results match the
 local replay scores. The final evaluation test set has not been evaluated.
@@ -23,7 +23,7 @@ See [contribution statement](docs/contributions.md) for the individual contribut
 
 | Field | Value |
 |---|---|
-| Team | 02-24-03403 |
+| Team |  WUBBA-02-24-03403  |
 | Track | Track 1 — English |
 | Submission ID | 1119143 |
 | Submission date | 16 December 2026 |
