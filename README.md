@@ -79,8 +79,10 @@ EQUIVALENCE, FORWARD_ENTAILMENT, BACKWARD_ENTAILMENT, NEGATIVE_OTHER.
 Obtain the official train/dev files from the task repo, extracting its official train/dev archives
 if needed. No source PhrasIS data or hidden test labels are required or included.
 
-The existing team Google Drive folder is not included in this ZIP. The coordinator should provide
-the instructor with an authorized copy/access to the folder and the rescued T5 ZIP if needed.
+Model weights, checkpoints, data and supporting artifacts are stored separately in the team
+[Google Drive project folder](https://drive.google.com/drive/folders/1rWJ-BXHxBUaEzJNKqqq7-5hPD0flk2CV?usp=sharing).
+Use the folder with authorized access; model weights are not included in this repository.
+The folder includes project artifacts needed for Colab replay; use the saved T5 rescue ZIP if necessary.
 Do not publish large model weights, restricted data, private credentials, or the dataset without
 checking permission. Use a private repository until code/data licensing and access are confirmed.
 
@@ -209,7 +211,7 @@ full declaration and take responsibility for the work. Original helper README in
 historical, not current project status.
 
 **Before course submission:** complete the individual analysis and paper-writing responsibilities in
-`docs/contributions.md`, provide authorized Drive access directions and submit the scientific paper
+`docs/contributions.md`, confirm instructor access to the linked Drive folder and submit the scientific paper
 and slides. The team should provide registration evidence and a full leaderboard screenshot to the
 instructor if required; the cropped leaderboard row above records the confirmed development result.
 Student IDs should be provided privately to the instructor rather than posted in this public repository.
