@@ -3,10 +3,40 @@
 University NLP project, Fall 2026. Four-class phrase-pair inference using classical and
 neural baselines, directional-consistency training, prompt engineering and probability voting.
 
-**Status (16 December 2026):** Development experiments and four-model checkpoint replay completed
-in the supplied Colab outputs. This repository is an organized course-delivery snapshot.
-The final evaluation test set has not been evaluated. The leaderboard/registration status
-must be confirmed by the team; local results are not leaderboard scores.
+**Team:** `02-24-03403`  
+**Status (18 December 2026):** Development experiments, four-model checkpoint replay and
+Codabench development submission completed. The submitted English Track 1 results match the
+local replay scores. The final evaluation test set has not been evaluated.
+
+## Team contributions
+
+| Team member | Confirmed implementation and experiment responsibilities |
+|---|---|
+| Aley eldin osama Ali Ali | DeBERTa and ELECTRA |
+| Moamen Wael Mohammed | FLAN-T5 and ensemble learning |
+| Ziad Magdy | BERT, baseline and ALBERT |
+| Seif Eldeen Nasser | ModernBERT |
+
+See [contribution statement](docs/contributions.md) for the individual contribution record.
+
+## Codabench development submission
+
+| Field | Value |
+|---|---|
+| Team | 02-24-03403 |
+| Track | Track 1 — English |
+| Submission ID | 1119143 |
+| Submission date | 16 December 2026 |
+| Status | Finished |
+| Weighted F1 | 0.840064 (84.01%) |
+| SoftCons | 0.866426 (86.64%) |
+| HardCons | 0.826715 (82.67%) |
+
+The values above were displayed on the development leaderboard and match the verified local
+ensemble. Development labels are public; this is not a final test result or an official ranking.
+
+![Codabench development leaderboard row (cropped evidence)](docs/codabench_development.webp)
+
 
 ## Results on the official English development set
 
@@ -155,8 +185,8 @@ if retraining so you do not overwrite verified artifacts. See each notebook's ac
 ## 5. Submission and analysis
 
 `submission/track1_development_submission.zip` is the final verified dev prediction file in the
-required format with exactly 660 rows, root member track1_predictions.csv, two columns. Upload this
-ZIP to the Development phase after team registration. This has not been uploaded by the packaging work.
+required format with exactly 660 rows, root member track1_predictions.csv, two columns.
+The team successfully submitted this ZIP to the Development phase (submission 1119143).
 Do not upload the entire repository ZIP to Codabench. In final evaluation, package the official test
 predictions and a plain-text description.txt (team/contact, system, models/data, independent prediction)
 at archive root, no extra files. Do not submit dev IDs to the final phase.
@@ -178,6 +208,8 @@ organization, debugging, verification scripts and documentation. The authors mus
 full declaration and take responsibility for the work. Original helper README in resources is
 historical, not current project status.
 
-**Before course submission:** fill the real contributor names/IDs and ownership table in
-`docs/contributions.md`; add authorized Drive access directions, registration/leaderboard evidence,
-scientific paper and slides. None of these are fabricated or represented as completed.
+**Before course submission:** complete the individual analysis and paper-writing responsibilities in
+`docs/contributions.md`, provide authorized Drive access directions and submit the scientific paper
+and slides. The team should provide registration evidence and a full leaderboard screenshot to the
+instructor if required; the cropped leaderboard row above records the confirmed development result.
+Student IDs should be provided privately to the instructor rather than posted in this public repository.

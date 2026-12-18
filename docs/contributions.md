@@ -1,12 +1,15 @@
-# Individual contribution statement — team must complete
+# Individual contribution statement
 
-The instructor requires actual experimental, analysis, and writing responsibilities, not only evaluation/presentation.
+Team: `02-24-03403`
 
-| Student name / ID | Model creation or optimization experiments owned | Analysis/code contributions | Paper sections authored |
+| Student name | Confirmed model/experiment ownership | Additional analysis/code responsibilities | Paper sections authored |
 |---|---|---|---|
-| Member 1 (fill in) | | | |
-| Member 2 (fill in) | | | |
-| Member 3 (fill in) | | | |
-| Member 4 (fill in) | | | |
+| Aley eldin osama Ali Ali | DeBERTa and ELECTRA | To be confirmed | To be confirmed |
+| Moamen Wael Mohammed | FLAN-T5 and ensemble learning | To be confirmed | To be confirmed |
+| Ziad Magdy | BERT, baseline and ALBERT | To be confirmed | To be confirmed |
+| Seif Eldeen Nasser | ModernBERT | To be confirmed | To be confirmed |
 
-Copy the completed table to README and the paper appendix. Confirm authorship and AI-tool declaration.
+Model and experiment ownership was confirmed by the team. Additional analysis and writing
+contributions must be completed with the actual responsibilities before course submission.
+Student IDs are intentionally omitted from this public file; provide them to the instructor privately.
+Confirm authorship and the AI-use declaration before submitting the paper.
