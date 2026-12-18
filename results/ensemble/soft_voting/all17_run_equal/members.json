@@ -1,0 +1,19 @@
+{
+  "albert/ce/seed42": 0.058823529411764705,
+  "albert/ce/seed43": 0.058823529411764705,
+  "albert/ce/seed44": 0.058823529411764705,
+  "albert/cons_lam1/seed42": 0.058823529411764705,
+  "albert/cons_lam1/seed43": 0.058823529411764705,
+  "albert/cons_lam1/seed44": 0.058823529411764705,
+  "deberta/ce/seed42": 0.058823529411764705,
+  "deberta/ce/seed43": 0.058823529411764705,
+  "deberta/ce/seed44": 0.058823529411764705,
+  "deberta/cons_lam1/seed42": 0.058823529411764705,
+  "deberta/cons_lam1/seed43": 0.058823529411764705,
+  "deberta/cons_lam1/seed44": 0.058823529411764705,
+  "electra/ce/seed42": 0.058823529411764705,
+  "modernbert/baseline/seed42": 0.058823529411764705,
+  "modernbert/optimized/seed42": 0.058823529411764705,
+  "t5_v2/standard/seed42": 0.058823529411764705,
+  "t5_v2/prompt/seed42": 0.058823529411764705
+}

@@ -1,0 +1,12 @@
+# Python >= 3.10 (required by the official scorer).
+# Google Colab already provides torch, pandas, numpy, scikit-learn, matplotlib: do not reinstall torch there.
+# Notebooks 01/02 install only what Colab lacks:  transformers  (+ sentencepiece protobuf for DeBERTa-v3)
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.11
+matplotlib>=3.7
+torch>=2.3
+transformers>=4.40
+sentencepiece>=0.2
+protobuf>=4.25

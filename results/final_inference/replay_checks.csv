@@ -1,0 +1,5 @@
+model,max_probability_difference,mean_probability_difference,label_mismatches,original_tolerance_passed
+deberta/ce/seed42,0.005628461616668745,0.00010395780207858283,0,False
+deberta/cons_lam1/seed42,0.004717050613098128,0.00010342251556120895,0,False
+modernbert/optimized/seed42,1.2103039169319985e-05,1.9546453316389562e-07,0,True
+t5_v2/prompt/seed42,2.9759216313429704e-08,2.9386272689771757e-09,0,True

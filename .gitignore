@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+models/
+checkpoints/
+data/
+*.safetensors
+pytorch_model.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+outputs/
+replay_outputs/

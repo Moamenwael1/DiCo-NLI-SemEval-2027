@@ -1,0 +1,6 @@
+{
+  "deberta/ce/seed42": 0.4,
+  "deberta/cons_lam1/seed42": 0.4,
+  "modernbert/optimized/seed42": 0.1,
+  "t5_v2/prompt/seed42": 0.1
+}

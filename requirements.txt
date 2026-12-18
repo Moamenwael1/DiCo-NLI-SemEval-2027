@@ -1,0 +1,20 @@
+# Minimal project dependencies. Colab already provides torch; do not reinstall it there.
+# Versions below are from the supplied final-run environment, except torch (hardware-specific).
+# This file is not a claim that all historical training runs shared one environment.
+transformers==4.57.6
+accelerate==1.16.0
+datasets==5.0.1
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+sentencepiece==0.2.1
+safetensors==0.8.0
+protobuf==7.36.2
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+scipy==1.16.3
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+tqdm==4.67.3
+torch>=2.3

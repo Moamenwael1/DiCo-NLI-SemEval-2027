@@ -1,0 +1,14 @@
+{
+  "model_tag": "tfidf_lr",
+  "experiment": "baseline",
+  "seed": 42,
+  "train_time_sec": 0.3979911804199219,
+  "dev_scores": {
+    "weighted_f1": 0.6122657823459964,
+    "soft_cons": 0.8050541516245487,
+    "hard_cons": 0.6462093862815884,
+    "macro_f1": 0.5817492148374501,
+    "accuracy": 0.6212121212121212,
+    "reversible_pairs": 277
+  }
+}

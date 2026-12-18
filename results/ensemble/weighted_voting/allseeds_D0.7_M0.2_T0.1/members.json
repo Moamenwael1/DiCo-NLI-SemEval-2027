@@ -1,0 +1,10 @@
+{
+  "deberta/ce/seed42": 0.11666666666666665,
+  "deberta/ce/seed43": 0.11666666666666665,
+  "deberta/ce/seed44": 0.11666666666666665,
+  "deberta/cons_lam1/seed42": 0.11666666666666665,
+  "deberta/cons_lam1/seed43": 0.11666666666666665,
+  "deberta/cons_lam1/seed44": 0.11666666666666665,
+  "modernbert/optimized/seed42": 0.2,
+  "t5_v2/prompt/seed42": 0.1
+}

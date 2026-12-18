@@ -1,0 +1,5 @@
+PASS: 17 saved probability files, 660 IDs each, individual and ensemble predicted labels, weighted F1, and submission ZIP.
+Weighted F1: 0.8400642968404352 accuracy: 0.8393939393939394
+Saved official metrics: {'weighted_f1': 0.840064296840435, 'soft_cons': 0.8664259927797834, 'hard_cons': 0.8267148014440433}
+Official SoftCons/HardCons not independently rescored: supply --reference.
+This check does not load model weights or retrain.

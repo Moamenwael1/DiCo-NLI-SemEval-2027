@@ -1,0 +1,51 @@
+{
+  "candidate": "seed42_deberta_modern_opt_t5_prompt",
+  "weights": {
+    "deberta/ce/seed42": 0.16666666666666666,
+    "deberta/cons_lam1/seed42": 0.16666666666666666,
+    "modernbert/optimized/seed42": 0.3333333333333333,
+    "t5_v2/prompt/seed42": 0.3333333333333333
+  },
+  "scores": {
+    "weighted_f1": 0.840064296840435,
+    "soft_cons": 0.8664259927797834,
+    "hard_cons": 0.8267148014440433
+  },
+  "checks": [
+    {
+      "model": "deberta/ce/seed42",
+      "max_probability_difference": 0.005628461616668745,
+      "mean_probability_difference": 0.00010395780207858283,
+      "label_mismatches": 0,
+      "original_tolerance_passed": false
+    },
+    {
+      "model": "deberta/cons_lam1/seed42",
+      "max_probability_difference": 0.004717050613098128,
+      "mean_probability_difference": 0.00010342251556120895,
+      "label_mismatches": 0,
+      "original_tolerance_passed": false
+    },
+    {
+      "model": "modernbert/optimized/seed42",
+      "max_probability_difference": 1.2103039169319985e-05,
+      "mean_probability_difference": 1.9546453316389562e-07,
+      "label_mismatches": 0,
+      "original_tolerance_passed": true
+    },
+    {
+      "model": "t5_v2/prompt/seed42",
+      "max_probability_difference": 2.9759216313429704e-08,
+      "mean_probability_difference": 2.9386272689771757e-09,
+      "label_mismatches": 0,
+      "original_tolerance_passed": true
+    }
+  ],
+  "ensemble_max_probability_difference": 0.0012949535444602978,
+  "ensemble_mean_probability_difference": 2.9009027612894992e-05,
+  "ensemble_label_mismatches": 0,
+  "exact_probability_replay": false,
+  "original_tolerance_passed": false,
+  "prediction_replay_verified": true,
+  "official_scores_verified": true
+}
