@@ -1,0 +1,37 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      MODEL_URL: http://model:8001
+      MODEL_DIR: /models
+      PRIMARY_TIMEOUT: ${PRIMARY_TIMEOUT:-15}
+      MAX_INFLIGHT: ${MAX_INFLIGHT:-2}
+      MAX_QUEUE: ${MAX_QUEUE:-32}
+      BENCHMARK_TOKEN: ${BENCHMARK_TOKEN:?set a random benchmark token in .env}
+    volumes:
+      - ./models/baseline:/models/baseline:ro
+      - evidence:/data
+    restart: unless-stopped
+  model:
+    build:
+      context: .
+      dockerfile: Dockerfile.model
+    environment:
+      MODEL_DIR: /models
+      DEVICE: cpu
+      TORCH_THREADS: ${TORCH_THREADS:-4}
+    volumes:
+      - ./models:/models:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://localhost:8001/health', timeout=2)"]
+      start_period: 180s
+      interval: 20s
+      timeout: 5s
+      retries: 3
+volumes:
+  evidence:

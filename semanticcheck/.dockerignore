@@ -1,0 +1,6 @@
+models
+.env
+.git
+load-results
+__pycache__
+*.zip
